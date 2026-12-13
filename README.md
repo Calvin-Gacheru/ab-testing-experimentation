@@ -130,7 +130,7 @@ bounds = ab.obrien_fleming_boundaries(n_looks=4)
 ## Project structure
 
 ```
-ab_testing_toolkit/
+ab-testing-experimentation/
 ├── README.md
 ├── setup.sh                      # one-command setup, tests, notebook
 ├── pyproject.toml                # installable package: pip install -e .
